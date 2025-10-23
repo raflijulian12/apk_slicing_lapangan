@@ -24,7 +24,6 @@ class _BookingSuccessPageState extends State<BookingSuccessPage> {
   @override
   Widget build(BuildContext context) {
     final dateStr = DateFormat('MMM d').format(widget.date);
-
     return Scaffold(
       body: SafeArea(
         child: Padding(
